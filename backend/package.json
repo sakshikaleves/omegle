@@ -4,9 +4,9 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "build": "npx tsc -b",
-    "start": "node dist/index.js",
-    "dev": "npm run build && npm run start"
+    "build": "node init && npx tsc -b",
+    "start": "node init && node dist/index.js",
+    "dev": "node init && npm run build && npm run start"
   },
   "keywords": [],
   "author": "",
